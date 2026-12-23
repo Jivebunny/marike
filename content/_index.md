@@ -26,4 +26,6 @@ U krijgt senior financiële expertise op afroep: scherp op de inhoud, pragmatisc
 
 Wilt u sparren over uw financiële uitdagingen of direct kennismaken? Neem vrijblijvend [contact](mailto:m.holtmaat@hcmfinance.nl) op om te bespreken hoe ik uw organisatie verder kan helpen.
 
+Scan de QR code hieronder of klik op de link voor een groter formaat.
+
 ![Image](images/marike-klein.png)

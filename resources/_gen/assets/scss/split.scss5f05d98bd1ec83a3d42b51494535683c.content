@@ -2409,7 +2409,7 @@ html {
 }
 
 a {
-  color: #000928;
+  color: #072862;
   text-decoration: none;
 }
 
@@ -2448,7 +2448,7 @@ a {
 .name {
   margin-top: 0px;
   margin-bottom: 40px;
-  color: #B54408;
+  color: #F36F14;
   font-size: 16px;
   font-weight: normal;
   line-height: 100%;
@@ -2462,7 +2462,7 @@ a {
 
 .tagline {
   margin-bottom: 40px;
-  color: #000928;
+  color: #072862;
   font-size: 58px;
   line-height: 100%;
 }
@@ -2470,19 +2470,19 @@ a {
 .bio p {
   margin-bottom: 40px;
   font-family: Roboto SemiCondensed, sans-serif;
-  color: #000928;
+  color: #072862;
   font-size: 21px;
   line-height: 140%;
 }
 
 .bio a {
-  border-bottom: 1px solid #000928;
+  border-bottom: 1px solid #072862;
   text-decoration: none;
 }
 
 .bio a:hover {
-  color: #B54408;
-  border-bottom: 1px solid #B54408;
+  color: #F36F14;
+  border-bottom: 1px solid #F36F14;
 }
 
 .bio h1,
@@ -2492,13 +2492,13 @@ a {
 .bio h5,
 .bio h6 {
   font-family: Roboto SemiCondensed, sans-serif;
-  color: #000928;
+  color: #072862;
 }
 
 .bio ul,
 .bio ol,
 .bio pre {
-  color: #000928;
+  color: #072862;
 }
 
 .text-block {
@@ -2514,13 +2514,13 @@ a {
 
 .list {
   font-family: Roboto SemiCondensed, sans-serif;
-  color: #000928;
+  color: #072862;
   font-size: 16px;
   line-height: 160%;
 }
 
 .list a:hover {
-  color: #B54408;
+  color: #F36F14;
 }
 
 .credit {
@@ -2579,7 +2579,7 @@ a {
 }
 
 .credit-links:hover {
-  color: #B54408;
+  color: #F36F14;
 }
 
 .image {
@@ -2609,7 +2609,7 @@ a {
   position: -webkit-absolute;
   position: absolute;
   top: 0;
-  right: 0;
+  right: 50%;
   display: block;
   margin: 15px;
   -webkit-align-self: flex-start;
@@ -2665,6 +2665,30 @@ a {
     min-height: auto;
     background-position: center center;
   }
+  .logo {
+    width: 100px;
+    height: 150px;
+    position: -webkit-absolute;
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: block;
+    margin: 15px;
+    -webkit-align-self: flex-start;
+    -ms-flex-item-align: start;
+    align-self: flex-start;
+    -webkit-box-flex: 0;
+    -webkit-flex: 0 auto;
+    -ms-flex: 0 auto;
+    flex: 0 auto;
+    background-image: url(../images/logo.png);
+    background-position: 50%;
+    background-size: cover;
+    -o-object-fit: cover;
+    object-fit: cover;
+    z-index: 1;
+    content: "";
+  }
 }
 @media screen and (max-width: 767px) {
   .name {
@@ -2689,8 +2713,8 @@ a {
     padding: 30px;
   }
   .image {
-    height: 240px;
-    max-height: 30vh;
+    height: 360px;
+    max-height: 40vh;
   }
   .logo {
     width: 50px;
